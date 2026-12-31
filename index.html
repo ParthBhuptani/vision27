@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vision27: free vision board wallpaper maker for 2027</title>
+<meta name="claude:search" content="Vision27 is a vision board wallpaper maker for 2027. Pick a board, add photos and dated goals, style each as a print, boarding pass, race bib or sticker, arrange them on a phone preview and download the wallpaper.">
+<meta name="description" content="Make a 2027 vision board wallpaper for your phone. Add photos and goals, pick a board, arrange and download. Free, no sign-up, photos stay on your device.">
+<meta name="theme-color" content="#14533f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vision27: free vision board wallpaper maker">
+<meta property="og:description" content="Turn your 2027 goals into a phone wallpaper. Free, no sign-up.">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@ParthBhuptani10">
+<meta name="author" content="Parth Bhuptani">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/schibsted-grotesk-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Vision27","applicationCategory":"DesignApplication","operatingSystem":"Any","description":"Vision board phone wallpaper maker","author":{"@type":"Person","name":"Parth Bhuptani","url":"https://parthbhuptani.me","sameAs":["https://github.com/ParthBhuptani","https://x.com/ParthBhuptani10"]},"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#top"><img src="favicon.svg" alt="" width="34" height="34">Vision27</a>
+  <button class="pill soft" data-go="make">Make my wallpaper</button>
+</header>
+<main id="top">
+<section class="hero">
+  <h1>Pin your 2027 where you can’t miss it.</h1>
+  <p class="lead">Make a vision board wallpaper from your goals. Add photos, choose a board and keep it on your phone.</p>
+  <button class="pill red big" data-go="make">Make my vision board wallpaper <span aria-hidden="true">↓</span></button>
+  <p class="fine">Free, with no sign-up. Your photos stay on your device.</p>
+</section>
+
+<div class="studio">
+<section class="preview">
+  <button class="phone" id="openArrange" aria-label="Arrange your wallpaper"><canvas id="mini"></canvas><span class="cam"></span></button>
+  <button class="pill blue" data-arrange>Tap to arrange and resize</button>
+</section>
+
+<div class="steps">
+<section id="make" class="step">
+  <h2><i>1</i>Pick a board</h2>
+  <div class="boards" id="boards" role="radiogroup" aria-label="Board"></div>
+  <p class="muted small" id="bgNote" hidden>Using your own photo. <button class="link" id="changeBg">Change it</button></p>
+  <input type="file" id="bgFile" accept="image/*" hidden>
+</section>
+
+<section class="step">
+  <h2><i>2</i>Add your goals <small id="count"></small></h2>
+  <p class="muted" id="exNote">These goals are examples. Type over them, or <button class="link" id="empty">start empty</button>.</p>
+  <div class="two"><button class="tile" id="addPhotos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM15.5 13a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0"/></svg> Add photos</button><button class="tile" id="addGoal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg> Write a goal</button></div>
+  <p class="muted small">No photo? Write a goal and it becomes a sticky note.</p>
+  <div id="goals"></div>
+  <input type="file" id="files" accept="image/*" multiple hidden>
+  <input type="file" id="one" accept="image/*" hidden>
+</section>
+
+<section class="step">
+  <h2><i>3</i>Choose your phone</h2>
+  <button class="line" id="device">Phone <span class="val"><span id="devName">This phone</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 10l4-4 4 4M8 14l4 4 4-4"/></svg></span></button>
+  <label class="line"><span>Match photo colours<small>Evens out light and colour between photos</small></span><input type="checkbox" role="switch" id="match" checked></label>
+</section>
+
+<div class="dock" id="dock">
+  <button class="pill red big" data-download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download my wallpaper</button>
+  <p class="fine" id="sized"></p>
+</div>
+</div>
+</div>
+
+<section class="looks">
+  <h2>Choose how each goal looks</h2>
+  <p>Every photo you add can become one of these. Tap a style under the goal and your board updates.</p>
+  <div class="grid" id="gallery"></div>
+</section>
+
+<section class="faq">
+  <h2>Questions about your vision board</h2>
+  <details><summary>How do I set it as my wallpaper?</summary><p>Download it, open it in your gallery or Photos, and choose Set as wallpaper.</p></details>
+  <details><summary>Are my photos uploaded?</summary><p>No. Your photos and goals are processed and saved in your own browser.</p></details>
+  <details><summary>Which phones does it fit?</summary><p>It can size the wallpaper for the phone you’re using, or for common iPhone and Android screens.</p></details>
+</section>
+</main>
+<footer>
+  <h2>See your goals every time you pick up your phone</h2>
+  <button class="pill red big" data-go="make">Make my wallpaper</button>
+  <p class="logo"><img src="favicon.svg" alt="" width="34" height="34">Vision27</p>
+  <p class="muted">Free, with no sign-up. Your photos and goals never leave this device.</p>
+  <p id="by">Built by <a href="https://parthbhuptani.me" target="_blank" rel="noopener author">Parth Bhuptani</a></p>
+  <nav class="social" aria-label="Parth Bhuptani links">
+    <a href="https://github.com/ParthBhuptani" target="_blank" rel="noopener me">GitHub</a>
+    <a href="https://x.com/ParthBhuptani10" target="_blank" rel="noopener me">Follow on X</a>
+  </nav>
+</footer>
+
+<div class="screen" id="arrange" hidden role="dialog" aria-modal="true" aria-label="Arrange wallpaper">
+  <div class="bar"><button class="round" id="undo" aria-label="Undo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7L4 12l5 5M4 12h10a6 6 0 0 1 6 6"/></svg></button><button class="round" id="reset" aria-label="Reset layout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2M4 3v5h5"/></svg></button><button class="pill done" id="done">Done</button></div>
+  <div class="phone large"><canvas id="stage"></canvas><span class="cam"></span></div>
+  <p class="hint" id="hint">Drag to move. Tap to resize or turn.</p>
+  <div id="tools" hidden>
+    <b id="itemName"></b>
+    <button id="smaller" aria-label="Smaller">−</button><button id="bigger" aria-label="Bigger">+</button>
+    <button id="left" aria-label="Turn left">↺</button><button id="right" aria-label="Turn right">↻</button>
+    <button id="itemReset">Reset</button>
+  </div>
+  <p class="muted cap">Preview</p>
+  <div class="viewrow"><div class="seg slide" id="views"><i></i></div><button class="round big-round" id="shuffle" aria-label="Shuffle layout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4h4v4M4 20L20 4M20 16v4h-4M15 15l5 5M4 4l5 5"/></svg></button></div>
+</div>
+
+<dialog id="devices" aria-label="Choose your phone"><div id="devList"></div></dialog>
+
+<div class="screen" id="touch" hidden role="dialog" aria-modal="true" aria-label="Touch up cut-out">
+  <h2>Touch up the cut-out</h2>
+  <p class="muted">Paint to remove or keep parts. Blue areas will be removed.</p>
+  <canvas id="ec"></canvas>
+  <div class="row"><div class="seg"><button id="mRem" aria-pressed="true">Remove</button><button id="mKeep" aria-pressed="false">Keep</button></div><button class="link" id="eUndo">Undo</button></div>
+  <label class="row">Size <input type="range" id="brush" min="4" max="60" value="20"></label>
+  <label class="row">Auto strength <input type="range" id="tol" min="10" max="110" value="42"></label>
+  <div class="row"><button class="pill soft" id="eCancel">Cancel</button><button class="pill red" id="eUse">Use cut-out</button></div>
+</div>
+
+<div class="sheetwrap" id="ready" hidden role="dialog" aria-modal="true" aria-label="Your wallpaper is ready">
+  <div class="sheet">
+    <h2>Your wallpaper is ready</h2>
+    <p class="box"><b>Not downloading?</b><br>Open this page in Chrome or Safari, not inside Instagram or another app. Or press and hold the picture.</p>
+    <img id="out" alt="Your finished wallpaper">
+    <button class="pill red big" id="again">Download again</button>
+    <p id="status" role="status"></p>
+    <a class="share" id="share" target="_blank" rel="noopener" href="https://x.com/intent/post?text=I%20just%20pinned%20my%202027%20goals%20to%20my%20lock%20screen%20with%20Vision27%20by%20%40ParthBhuptani10">Share on X</a>
+    <button class="link" id="copy">Copy the link</button>
+    <button class="link strong" id="closeReady">Done</button>
+  </div>
+</div>
+<noscript><p class="fine">Turn on JavaScript to make your wallpaper.</p></noscript>
+<script src="draw.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
